@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Futuristic Dark Palette -->
+    <color name="bg_main">#0A0E1A</color>
+    <color name="surface">#111827</color>
+    <color name="accent_cyan">#00D4FF</color>
+    <color name="accent_cyan_alpha15">#2600D4FF</color>
+    <color name="accent_cyan_alpha30">#4D00D4FF</color>
+    <color name="secondary_violet">#7C3AED</color>
+    <color name="success">#10B981</color>
+    <color name="danger">#EF4444</color>
+    <color name="gray_muted">#4B5563</color>
+</resources>
